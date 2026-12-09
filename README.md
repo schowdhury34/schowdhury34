@@ -7,6 +7,7 @@
 Building production **GenAI, Hybrid RAG, Agentic AI, and Data-Centric ML** systems for **BFSI**
 
 [![Live Demo — RBI Circular RAG](https://img.shields.io/badge/Live%20Demo-RBI%20Circular%20RAG-1F4E79?style=for-the-badge&logo=streamlit&logoColor=white)](https://rbi-circular-assistant.streamlit.app/)
+[![IEEE Xplore](https://img.shields.io/badge/IEEE%20Xplore-Published%20Author-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/author/37088564319)
 [![GitHub](https://img.shields.io/badge/GitHub-schowdhury34-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/schowdhury34)
 
 </div>
@@ -26,15 +27,15 @@ Building production **GenAI, Hybrid RAG, Agentic AI, and Data-Centric ML** syste
 | Project | What It Does | Core Stack | Highlights |
 | :--- | :--- | :--- | :--- |
 | [**RBI Circular RAG**](https://github.com/schowdhury34/rbi-rag) | Compliance assistant answering RBI regulatory queries with exact circular citations, page numbers, excerpts, and `rbi.org.in` links | `Python` `Qdrant` `FastEmbed ONNX` `LangGraph` `Gemini` `Groq` `Streamlit` `GitHub Actions` | **121 RBI policies** (8,277 passages), daily automated cloud sync, hybrid dense+BM25 RRF + ONNX reranker · [**Live App ↗**](https://rbi-circular-assistant.streamlit.app/) |
-| [**Bank Customer Churn Prediction**](https://github.com/schowdhury34/bank-customer-churn-prediction) | IIT Jodhpur M.Tech thesis on data-centric retail banking churn modeling with SHAP explainability and economic threshold optimization | `Python` `LightGBM` `XGBoost` `SHAP` `SMOTE` `scikit-learn` `Jupyter` | **0.961 recall** (stacking), cost-optimized threshold `τ = 0.06` minimizing loss to **$730,500**, backed by **2 IEEE papers** |
+| [**Bank Customer Churn Prediction**](https://github.com/schowdhury34/bank-customer-churn-prediction) | IIT Jodhpur M.Tech thesis on data-centric retail banking churn modeling with SHAP explainability and economic threshold optimization | `Python` `LightGBM` `XGBoost` `SHAP` `SMOTE` `scikit-learn` `Jupyter` | **0.961 recall** (stacking), cost-optimized threshold `τ = 0.06` minimizing loss to **$730,500** · [**IEEE NELEX 2026 ↗**](https://ieeexplore.ieee.org/document/11590172) |
 | [**Researcher Assistant (Cognivia)**](https://github.com/schowdhury34/researcher_assistant) | ReAct (`Thought → Act → Observation`) agent interleaving reasoning with external tools for grounded research workflows | `Python` `ReAct` `LLM Agents` | Demonstrates grounded multi-step tool use over pure chain-of-thought prompting |
 
 ---
 
-### Research & Publications
+### Publication
 
-1. **Samrat Chowdhury** and Nishant Kumar, *"A Data-Centric Framework for Bank Customer Churn Prediction Using Domain-Driven Feature Engineering and Class Rebalancing,"* **IEEE NELE 2025**, VIT Vellore, India. — **`Accepted & Presented`**
-2. **Samrat Chowdhury** and Nishant Kumar, *"Data-Centric Churn Prediction in Retail Banking Using Hybrid Ensemble Learning and Threshold Optimization,"* **2nd IEEE RESEM 2026**, MANIT Bhopal, India. — **`Under Review`**
+- **Samrat Chowdhury** and Nishant Kumar, *"A Data-Centric Framework for Bank Customer Churn Prediction Using Domain-Driven Feature Engineering and Class Rebalancing,"* **2026 International Conference on Next Generation Electronics (IEEE NELEX 2026)**, Vellore, India, May 2026.
+  - [**IEEE Xplore ↗**](https://ieeexplore.ieee.org/document/11590172) · [**DOI: 10.1109/NELeX69209.2026.11590172**](https://doi.org/10.1109/NELeX69209.2026.11590172)
 
 ---
 
