@@ -1,16 +1,67 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**schowdhury34/schowdhury34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Samrat Chowdhury
 
-Here are some ideas to get you started:
+**Senior Manager IT @ Punjab National Bank · M.Tech (AI), IIT Jodhpur · IEEE Published Researcher**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building production **GenAI, Hybrid RAG, Agentic AI, and Data-Centric ML** systems for **BFSI**
+
+[![Live Demo — RBI Circular RAG](https://img.shields.io/badge/Live%20Demo-RBI%20Circular%20RAG-1F4E79?style=for-the-badge&logo=streamlit&logoColor=white)](https://rbi-circular-assistant.streamlit.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-schowdhury34-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/schowdhury34)
+
+</div>
+
+---
+
+### About Me
+
+- **Industry + Research Bridge:** Combining enterprise banking IT leadership at **Punjab National Bank** with graduate AI research from the **School of Artificial Intelligence and Data Science, IIT Jodhpur**.
+- **Applied GenAI & RegTech:** Designing citation-grounded RAG pipelines, LangGraph tool-calling agents, and cloud-native compliance assistants tailored to Indian banking regulations (RBI).
+- **Data-Centric & Explainable ML:** Focused on imbalanced banking datasets, SHAP explainability, hybrid ensembles, and cost-sensitive decision thresholds aligned to real financial loss.
+
+---
+
+### Featured Projects
+
+| Project | What It Does | Core Stack | Highlights |
+| :--- | :--- | :--- | :--- |
+| [**RBI Circular RAG**](https://github.com/schowdhury34/rbi-rag) | Compliance assistant answering RBI regulatory queries with exact circular citations, page numbers, excerpts, and `rbi.org.in` links | `Python` `Qdrant` `FastEmbed ONNX` `LangGraph` `Gemini` `Groq` `Streamlit` `GitHub Actions` | **121 RBI policies** (8,277 passages), daily automated cloud sync, hybrid dense+BM25 RRF + ONNX reranker · [**Live App ↗**](https://rbi-circular-assistant.streamlit.app/) |
+| [**Bank Customer Churn Prediction**](https://github.com/schowdhury34/bank-customer-churn-prediction) | IIT Jodhpur M.Tech thesis on data-centric retail banking churn modeling with SHAP explainability and economic threshold optimization | `Python` `LightGBM` `XGBoost` `SHAP` `SMOTE` `scikit-learn` `Jupyter` | **0.961 recall** (stacking), cost-optimized threshold `τ = 0.06` minimizing loss to **$730,500**, backed by **2 IEEE papers** |
+| [**Researcher Assistant (Cognivia)**](https://github.com/schowdhury34/researcher_assistant) | ReAct (`Thought → Act → Observation`) agent interleaving reasoning with external tools for grounded research workflows | `Python` `ReAct` `LLM Agents` | Demonstrates grounded multi-step tool use over pure chain-of-thought prompting |
+
+---
+
+### Research & Publications
+
+1. **Samrat Chowdhury** and Nishant Kumar, *"A Data-Centric Framework for Bank Customer Churn Prediction Using Domain-Driven Feature Engineering and Class Rebalancing,"* **IEEE NELE 2025**, VIT Vellore, India. — **`Accepted & Presented`**
+2. **Samrat Chowdhury** and Nishant Kumar, *"Data-Centric Churn Prediction in Retail Banking Using Hybrid Ensemble Learning and Threshold Optimization,"* **2nd IEEE RESEM 2026**, MANIT Bhopal, India. — **`Under Review`**
+
+---
+
+### Tech Stack
+
+**GenAI, RAG & Agents**
+
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
+![ONNX Runtime](https://img.shields.io/badge/ONNX%20%2F%20FastEmbed-005CED?style=flat-square&logo=onnx&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Machine Learning & Explainability**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square)
+![XGBoost](https://img.shields.io/badge/XGBoost-EB5E28?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-6A1B9A?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**Data & Cloud Engineering**
+
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![PyMuPDF](https://img.shields.io/badge/PyMuPDF-2B5B84?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
