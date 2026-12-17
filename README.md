@@ -7,7 +7,7 @@
 Building production **GenAI, Hybrid RAG, Agentic AI, and Data-Centric ML** systems for **BFSI**
 
 [![Live Demo — RBI Circular RAG](https://img.shields.io/badge/Live%20Demo-RBI%20Circular%20RAG-1F4E79?style=for-the-badge&logo=streamlit&logoColor=white)](https://rbi-circular-assistant.streamlit.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samrat-chowdhury-835251176)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chowdhurysamrat)
 [![IEEE Xplore](https://img.shields.io/badge/IEEE%20Xplore-Author-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/author/37088564319)
 [![GitHub](https://img.shields.io/badge/GitHub-schowdhury34-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/schowdhury34)
 
