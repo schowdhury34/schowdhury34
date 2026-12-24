@@ -28,15 +28,16 @@ Building production **GenAI, Hybrid RAG, Agentic AI, and Data-Centric ML** syste
 | Project | What It Does | Core Stack | Highlights |
 | :--- | :--- | :--- | :--- |
 | [**RBI Circular RAG**](https://github.com/schowdhury34/rbi-rag) | Compliance assistant answering RBI regulatory queries with exact circular citations, page numbers, excerpts, and `rbi.org.in` links | `Python` `Qdrant` `FastEmbed ONNX` `LangGraph` `Gemini` `Groq` `Streamlit` `GitHub Actions` | **121 RBI policies** (8,277 passages), daily automated cloud sync, hybrid dense+BM25 RRF + ONNX reranker · [**Live App ↗**](https://rbi-circular-assistant.streamlit.app/) |
-| [**Bank Customer Churn Prediction**](https://github.com/schowdhury34/bank-customer-churn-prediction) | IIT Jodhpur M.Tech thesis on data-centric retail banking churn modeling with SHAP explainability and economic threshold optimization | `Python` `LightGBM` `XGBoost` `SHAP` `SMOTE` `scikit-learn` `Jupyter` | **0.961 recall** (stacking), cost-optimized threshold `τ = 0.06` minimizing loss to **$730,500** · [**IEEE NELEX 2026 ↗**](https://ieeexplore.ieee.org/document/11590172) |
+| [**Bank Customer Churn Prediction**](https://github.com/schowdhury34/bank-customer-churn-prediction) | IIT Jodhpur M.Tech thesis on data-centric retail banking churn modeling with SHAP explainability and economic threshold optimization | `Python` `LightGBM` `XGBoost` `SHAP` `SMOTE` `scikit-learn` `Jupyter` | Cost-optimized threshold `τ = 0.06` (**0.948 recall**, minimizing loss to **$730,500**) · [**IEEE NELEX 2026 ↗**](https://ieeexplore.ieee.org/document/11590172) & **IEEE INDICON 2026** |
 | [**Researcher Assistant (Cognivia)**](https://github.com/schowdhury34/researcher_assistant) | Multi-agent ReAct (`Thought → Act → Observation`) assistant combining live web search, sandboxed Python REPL validation, and LangGraph orchestration | `Python` `LangGraph` `Groq` `Gemini` `DuckDuckGo` `Sandboxed REPL` `Streamlit` | Automatic Groq/Gemini failover, AST-sandboxed Python execution, 101 passing tests · [**Live App ↗**](https://researcherassistant.streamlit.app/) |
 
 ---
 
-### Publication
+### Publications
 
-- **Samrat Chowdhury** and Nishant Kumar, *"A Data-Centric Framework for Bank Customer Churn Prediction Using Domain-Driven Feature Engineering and Class Rebalancing,"* **2026 International Conference on Next Generation Electronics (IEEE NELEX 2026)**, Vellore, India, May 2026.
-  - [**IEEE Xplore ↗**](https://ieeexplore.ieee.org/document/11590172) · [**DOI: 10.1109/NELeX69209.2026.11590172**](https://doi.org/10.1109/NELeX69209.2026.11590172)
+1. **Samrat Chowdhury** and Nishant Kumar, *"A Data-Centric Framework for Bank Customer Churn Prediction Using Domain-Driven Feature Engineering and Class Rebalancing,"* **2026 International Conference on Next Generation Electronics (IEEE NELEX 2026)**, Vellore, India, May 2026. — **`Published`**
+   - [**IEEE Xplore ↗**](https://ieeexplore.ieee.org/document/11590172) · [**DOI: 10.1109/NELeX69209.2026.11590172**](https://doi.org/10.1109/NELeX69209.2026.11590172)
+2. **Samrat Chowdhury**, Nisha Chowdhury, and Nishant Kumar, *"Data-Centric Churn Prediction in Retail Banking Using Hybrid Ensemble Learning and Threshold Optimization,"* **23rd IEEE India Council International Conference (IEEE INDICON 2026)**, Sri Sairam Engineering College, Chennai, India, 18–20 December 2026 (IEEE Conference Record `#72446`). — **`Accepted & Presented`**
 
 ---
 
